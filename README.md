@@ -75,9 +75,4 @@ BankingSystem-SpringBoot/
 
 ---
 
-## 📝 License
-This project is licensed under the MIT License.  
-
----
-
 💡 *Developed with ❤️ using Java Spring Boot, HTML, CSS, and SQLite3.*
