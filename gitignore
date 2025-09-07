@@ -1,0 +1,28 @@
+# Maven target directory
+/target/
+
+# Compiled class files
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# IDE settings
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+
+# Logs
+*.log
+
+# SQLite database files (keep main one if needed)
+*.db
+*.sqlite
+
+# OS files
+.DS_Store
+Thumbs.db
